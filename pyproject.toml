@@ -1,17 +1,14 @@
-[tool.poetry]
+[project]
 name = "secboot"
-version = "2.0.4"
+version = "2.0.5"
 description = ""
-authors = ["dadevel <dadevel@disroot.org>"]
 license = "MIT"
 readme = "README.md"
+requires-python = ">=3.11"
 
-[tool.poetry.scripts]
+[project.scripts]
 secboot = "secboot.main:main"
 
-[tool.poetry.dependencies]
-python = "^3.11"
-
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
